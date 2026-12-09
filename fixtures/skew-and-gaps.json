@@ -1,0 +1,21 @@
+{
+  "start": "2026-01-01T12:00:00Z", "end": "2026-01-01T12:05:00Z", "window_s": 60,
+  "trace_clock_ahead_s": 7, "min_samples": 2, "outage_threshold_pct": 50,
+  "aggregates": [
+    {"at":"2026-01-01T12:00:00Z","requests":10,"errors":1},
+    {"at":"2026-01-01T12:01:00Z","requests":10,"errors":8},
+    {"at":"2026-01-01T12:03:00Z","requests":10,"errors":6},
+    {"at":"2026-01-01T12:04:00Z","requests":0,"errors":0}
+  ],
+  "traces": [
+    {"id":"a","at":"2026-01-01T12:00:09Z","outcome":"ok"},
+    {"id":"b","at":"2026-01-01T12:01:06Z","outcome":"ok"},
+    {"id":"b","at":"2026-01-01T12:01:06Z","outcome":"ok"},
+    {"id":"c","at":"2026-01-01T12:01:07Z","outcome":"error"},
+    {"id":"d","at":"2026-01-01T12:01:08Z","outcome":"error"},
+    {"id":"e","at":"2026-01-01T12:02:17Z","outcome":"error"},
+    {"id":"f","at":"2026-01-01T12:03:14Z","outcome":"ok"},
+    {"id":"g","at":"2026-01-01T12:03:15Z","outcome":"ok"},
+    {"id":"outside","at":"2026-01-01T12:05:07Z","outcome":"ok"}
+  ]
+}
